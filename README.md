@@ -30,7 +30,11 @@ Vector is in development. Select a screenshot to view it larger.
 
 Nioni Studio is in active development. Photo, Video, and Audio are the main editing workspaces. Vector is in development, and effects integration is planned for Video.
 
-[Build and release status](docs/BUILD.md) · [Local AI workflows](docs/WORKFLOWS.md)
+## Documentation
+
+- [Product guide](docs/GUIDE.md) — Home, Photo, Video, Audio, and what is in development.
+- [Local AI workflows](docs/WORKFLOWS.md) — run generation locally and choose how much control you need.
+- [Build and release status](docs/BUILD.md) — public availability.
 
 ## Ownership
 
