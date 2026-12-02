@@ -1,24 +1,36 @@
-# NIONI™ Studio
+# Nioni Studio
 
-### Imagine. Create. Transform.
+![Nioni Studio banner with a portrait, neon trails, and an audio waveform](docs/media/banner.webp)
 
-NIONI Studio is an independent, AI-powered creative suite currently under active development.
+**Local AI. Your way.**
 
-Designed to bring multiple creative disciplines together within a unified workspace.
+Edit photos, cut video, and mix audio in one native desktop app. Run ComfyUI workflows on your own machine, keep models in folders you control, and bring generated media into your edit. Use the Generate panel for everyday work and open the node editor when you want to work directly on the graph.
 
-## Creative Workspaces
+[Visit the Nioni Studio website](https://nioni-studio.brightcrumb258.chatgpt.site)
 
-- **Photo** — Image creation and editing.
-- **Vector** — Vector graphics and design.
-- **Video** — Video generation, editing and production.
-- **Audio** — Audio creation and processing.
-- **Workflow** — Customizable, node-based creative workflows.
+## Inside Nioni Studio
 
-## Development Status
+### Home
 
-NIONI Studio is currently in private development. Features, screenshots and development announcements will be published as the project evolves.
+Choose a workspace or reopen a recent project.
 
-Source code and application downloads are not currently available to the public.
+[![Home screen with Photo, Vector, Video, and Audio workspace cards](docs/media/home.webp)](docs/media/home.webp)
+
+| Photo | Video |
+| --- | --- |
+| [![Photo editor with an image canvas and SDXL generation controls](docs/media/photo.webp)](docs/media/photo.webp) | [![Video editor with source and program monitors, a timeline, and generation controls](docs/media/video.webp)](docs/media/video.webp) |
+
+| Audio | Workflow Builder |
+| --- | --- |
+| [![Audio editor with a multitrack timeline and mixer](docs/media/audio.webp)](docs/media/audio.webp) | [![Workflow Builder with a ComfyUI graph and exposed parameters](docs/media/workflows.webp)](docs/media/workflows.webp) |
+
+Vector is in development. Select a screenshot to view it larger.
+
+## Development and availability
+
+Nioni Studio is in active development. Photo, Video, and Audio are the main editing workspaces. Vector is in development, and effects integration is planned for Video.
+
+[Build and release status](docs/BUILD.md) · [Local AI workflows](docs/WORKFLOWS.md)
 
 ## Ownership
 
